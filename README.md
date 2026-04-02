@@ -1,0 +1,60 @@
+# Análise de Dados - Cacau Nuts
+
+- **Descrição:** Análise de Dados sobre uma empresa fictícia de chocolate, a Cacau Nuts.
+- **Autor:** Efraim de Jesus Farias Costa
+- **Software:** Power BI
+
+---
+
+## Tabelas
+
+- **Fato:** Vendas
+- **Dimensões:** Produtos, Vendedores, Regiões e Categorias (de produtos)
+
+---
+
+## Processo
+
+### 1. Carregamento dos Dados (Tabelas)
+
+Nesta 1ª fase, carreguei as tabelas FATO e DIMENSÃO: Vendas, Produtos, Vendedores, Regiões e Categorias.
+
+Elas estão nomeadas em inglês e em 2 formatos diferentes, Excel e CSV.
+
+- `Sales2014.csv`, `Sales2015.csv`, `Sales2016.csv` e `Sales2017.csv`
+- `Product.csv`, `Geography.xlsx`, `SalesRep.xlsx`, `Categories.xlsx` e `SubCategories.xlsx`
+
+### 2. Tratamento
+
+Nesta estapa, fiz o TRATAMENTO dos dados, que envolveu:
+
+- mesclar várias tabelas de vendas numa única tabela (`Sales2014`, `Sales2015`... ---> `Sales`)
+- transformar colunas fracionadas em porcentagem (0.15 ---> 15%)
+- padronizar a data (01.01.2014 ---> 01/01/2014)
+- separar um dado para cada coluna, pois alguns estavam agrupados numa só coluna
+- traduzir nomes para PT-BR (Germany ---> Alemanha)
+- etc.
+
+### 3. Relacionamento
+
+Aqui, estabeleci RELAÇÕES entre as tabelas:
+
+- Vendas <---> Produtos
+- Vendas <---> Vendedores
+- Vendas <---> Regiões
+- Produtos <---> Categorias
+- Categorias <---> Subcategorias
+
+### 4. Medições
+
+Após os longos passos anteriores, chegou o momento de definir várias medidas.
+
+Essas medidas servem como base para criação de novas colunas, cartões, gráficos e da futura DASHBOARD:
+
+- Custo Total
+- Faturamento Total
+- Lucro Total
+- Margem de Lucro
+- etc.
+
+---
