@@ -1,15 +1,17 @@
 # Análise de Dados - Cacau Nuts
 
-- **Descrição:** Análise de Dados sobre uma empresa fictícia de chocolate, a Cacau Nuts.
-- **Autor:** Efraim de Jesus Farias Costa
+- **Descrição:** Análise de Dados sobre as VENDAS de uma empresa fictícia de chocolate, a Cacau Nuts.
+- **Autor:** Efraim Costa
 - **Software:** Power BI
 
 ---
 
-## Tabelas
+## Visão Geral
 
 - **Fato:** Vendas
 - **Dimensões:** Produtos, Vendedores, Regiões e Categorias (de produtos)
+- **Período:** 2014-2017
+- **Moeda:** Dólar ($)
 
 ---
 
@@ -47,14 +49,28 @@ Aqui, estabeleci RELAÇÕES entre as tabelas:
 
 ### 4. Medições
 
-Após os longos passos anteriores, chegou o momento de definir várias medidas.
+Após os longos passos anteriores, chegou o momento de definir várias MEDIDAS através de fórmulas DAX.
 
-Essas medidas servem como base para criação de novas colunas, cartões, gráficos e da futura DASHBOARD:
+Estas medidas servem como base para criação de novas colunas, cartões, gráficos e da futura DASHBOARD:
 
 - Custo Total
 - Faturamento Total
 - Lucro Total
 - Margem de Lucro
 - etc.
+
+### 5. Dashboard
+
+Com as principais medições feitas, elaborei a DASHBOARD DE VENDAS, contendo:
+
+- Faturamento Total
+- Ticket Médio
+- Chocolates Vendidos (un.)
+
+Além de GRÁFICOS:
+
+- Faturamento ao longo dos ANOS/MESES
+- Vendas por PAÍS
+- Desempenho dos VENDEDORES
 
 ---
