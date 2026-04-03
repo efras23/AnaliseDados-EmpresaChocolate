@@ -8,9 +8,7 @@
 
 ## Visão Geral
 
-
-<img src="./assets/Screenshot-Dashboard.png" alt="Dashboard de Vendas" width="90%">
-
+<img src="./assets/Screenshot-Dashboard.png" title="Screenshot: Dashboard de Vendas" alt="Dashboard de Vendas" width="80%">
 
 - **Tabela Fato:** Vendas
 - **Tabelas Dimensão:** Produtos, Vendedores, Regiões e Categorias (de produtos)
