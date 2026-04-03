@@ -8,8 +8,12 @@
 
 ## Visão Geral
 
-- **Fato:** Vendas
-- **Dimensões:** Produtos, Vendedores, Regiões e Categorias (de produtos)
+
+<img src="./assets/Screenshot-Dashboard.png" alt="Dashboard de Vendas" width="90%">
+
+
+- **Tabela Fato:** Vendas
+- **Tabelas Dimensão:** Produtos, Vendedores, Regiões e Categorias (de produtos)
 - **Período:** 2014-2017
 - **Moeda:** Dólar ($)
 
@@ -21,7 +25,7 @@
 
 Nesta 1ª fase, carreguei as tabelas FATO e DIMENSÃO: Vendas, Produtos, Vendedores, Regiões e Categorias.
 
-Elas estão nomeadas em inglês e em 2 formatos diferentes, Excel e CSV.
+Elas estão nomeadas em INGLÊS e em 2 formatos diferentes (Excel e CSV):
 
 - `Sales2014.csv`, `Sales2015.csv`, `Sales2016.csv` e `Sales2017.csv`
 - `Product.csv`, `Geography.xlsx`, `SalesRep.xlsx`, `Categories.xlsx` e `SubCategories.xlsx`
@@ -64,13 +68,14 @@ Estas medidas servem como base para criação de novas colunas, cartões, gráfi
 Com as principais medições feitas, elaborei a DASHBOARD DE VENDAS, contendo:
 
 - Faturamento Total
+- Lucro 
 - Ticket Médio
-- Chocolates Vendidos (un.)
+- Bombons Vendidos (un.) etc.
 
 Além de GRÁFICOS:
 
-- Faturamento ao longo dos ANOS/MESES
-- Vendas por PAÍS
-- Desempenho dos VENDEDORES
+- Faturamento Total ao longo dos ANOS/MESES
+- Porcentagem de Vendas por PAÍS
+- Desempenho dos VENDEDORES etc.
 
 ---
